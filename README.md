@@ -24,6 +24,28 @@ I won't pretend I've built massive systems or contributed to huge open-source pr
 
 ---
 
+## 🎯 What I'm Looking For
+
+I'm actively looking for opportunities to grow, and I'm putting that out there openly:
+
+- 💼 **Internships or attachments** in software development, web development, or embedded systems (even unpaid learning opportunities are valuable to me).
+- 🧑‍🏫 **Mentorship** from more experienced developers — someone who can point out what I'm doing wrong and help me improve.
+- 🤝 **Collaborators** on projects that solve real problems in Uganda or East Africa.
+- 📚 **Open-source maintainers** willing to let a student contribute, even if it's just documentation or small fixes at first.
+
+If you're in a position to offer any of these, my email is below. I don't expect anything handed to me — I just want a foot in the door.
+
+---
+
+## 🚀 Currently Working On
+
+- 🔨 **Improving my ESP32 security project** — refining the brute-force lockout and adding better logging.
+- 🌐 **Expanding my JavaScript skills** — building small interactive web tools to practice.
+- 📖 **Studying data structures & algorithms** — because strong fundamentals will outlast any framework.
+- 🧪 **Learning Git workflows properly** — branches, pull requests, code review, the real stuff.
+
+---
+
 ## 🌱 What I'm Currently Learning
 
 - **Computer Science fundamentals** at Gulu University — algorithms, data structures, and the theory behind the code I write.
@@ -51,7 +73,19 @@ I won't pretend I've built massive systems or contributed to huge open-source pr
 
 </div>
 
-> I'm not claiming mastery of all of these — these are the tools I actually use in my coursework and personal projects. Growth over hype.
+### Skills at a Glance
+
+| Skill | Level | Notes |
+|-------|-------|-------|
+| Python | 🟢 Comfortable | Coursework, calculators, OOP assignments |
+| HTML / CSS | 🟢 Comfortable | Multiple web projects and semantic HTML assignments |
+| JavaScript | 🟡 Learning | Currently building small interactive tools |
+| C++ / Arduino | 🟡 Learning | ESP32 projects — security lighting, Bluetooth streaming |
+| Git & GitHub | 🟡 Learning | Daily use, still improving workflow |
+| Embedded Systems (ESP32) | 🟡 Learning | WiFi, Bluetooth, web-controlled hardware |
+| Data Structures & Algorithms | 🟠 Beginner | Studying actively — not yet applied in a project |
+
+> I'm honest about where I stand because pretending otherwise helps nobody. Everything marked 🟠 is something I'm actively working on.
 
 ---
 
@@ -63,10 +97,12 @@ Here are the projects I'm most proud of so far. Each one taught me something I d
 > An ESP32-based Bluetooth audio streaming project that interfaces with Spotify. This one taught me a lot about hardware-software integration, Bluetooth protocols, and how much patience debugging embedded code requires.
 - **Tech:** C++ / Arduino, ESP32
 - **License:** MIT
+- **Run it:** Flash the `.ino` file to an ESP32 using Arduino IDE, pair via Bluetooth, and connect to Spotify.
 
 ### 🔐 [Olara Potential Security Lighting System](https://github.com/GAT301-2024/Olara-potential-Security-lighting-System)
 > A secure ESP32 lighting control system with a password-protected web interface for controlling RGB LEDs over WiFi. Features WPA2 security, brute-force lockout protection, and a captive portal. This project combined two things I care about — embedded systems and security.
 - **Tech:** C++ / Arduino, ESP32, WiFi, Web Interface
+- **Run it:** Upload the sketch to your ESP32, connect to the device's WiFi hotspot, and open the web interface in your browser.
 
 ### 🛡️ [SecureGuard Pro](https://github.com/GAT301-2024/SecureGuard-Pro)
 > A team project built as part of my coursework. Contributed as **Olara Emmanuel (24/U/3714/GCS/PS)**. Focused on secure systems design with C++.
@@ -80,29 +116,35 @@ Here are the projects I'm most proud of so far. Each one taught me something I d
 > A JavaScript-based web development project. One of my ongoing experiments in building interactive front-end experiences.
 - **Tech:** JavaScript
 - **License:** MIT
+- **Run it:** Open `index.html` in any modern browser — no build step needed.
 
 ### 🧮 [Scientific Calculator](https://github.com/Fthnath/scientific-calculator)
-> A Python-based scientific calculator built to practice handling user input, functions, and clean logic. Simple, but it was one of my first real Python projects and it taught me the value of writing readable code.
+> A Python-based scientific calculator built to practice handling user input, functions, and clean logic.
 - **Tech:** Python
+- **Run it:** `python calculator.py` in any Python 3 environment.
 
 ### 🧮 [Basic Calculator](https://github.com/Fthnath/basic_calculator)
-> A beginner-friendly Python calculator — my earliest attempt at building something that actually *worked*. Still keep it around as a reminder of where I started.
+> A beginner-friendly Python calculator — my earliest attempt at building something that actually *worked*.
 - **Tech:** Python
+- **Run it:** `python calculator.py`
 
 ### 🐍 [Object-Oriented Programming Assignment](https://github.com/Fthnath/Object-Oriented-Programming-Assignment)
-> Coursework applying OOP principles in Python — classes, inheritance, encapsulation, and all the good stuff that makes code maintainable.
+> Coursework applying OOP principles in Python — classes, inheritance, encapsulation.
 - **Tech:** Python
+- **Run it:** `python main.py` (see repo for entry point).
 
 ### 📄 [Semantic HTML5 Assignment](https://github.com/Fthnath/Semantic-HTML5-assignment) & [HTML5 Semantic Assignment](https://github.com/Fthnath/html5-semantic-assignment-)
-> Coursework focused on writing clean, accessible, semantically correct HTML5. Learning that good markup is just as important as good styling.
+> Coursework focused on writing clean, accessible, semantically correct HTML5.
 - **Tech:** HTML5, CSS
+- **Run it:** Open any `.html` file in a browser.
 
 ### 🌍 [KBMO Research Center](https://github.com/Fthnath/kbmo_research_center)
-> A website project for the KBMO Center for Translational Research. One of my first opportunities to build something for a real-world context rather than just coursework.
+> A website project for the KBMO Center for Translational Research — my first real-world web context.
 - **Tech:** HTML / CSS
+- **Run it:** Open `index.html` in a browser.
 
 ### 🌐 [Simple Website](https://github.com/Fthnath/Simplewwbsite)
-> A simple website — early practice in layout, structure, and getting comfortable with the web.
+> A simple website — early practice in layout and structure.
 - **Tech:** HTML
 
 ---
@@ -131,7 +173,7 @@ If you're working on something and think a curious, hardworking student could ad
 
 📧 **Email:** [eolara68@gmail.com](mailto:eolara68@gmail.com) — fastest way to reach me.
 🏫 **Institution:** Gulu University, Uganda
-🆔 **Student ID:** 24/U/3714/GCS/PS
+🆔 **Registration Number:** 24/U/3714/GCS/PS
 📍 **Based in:** Gulu, Uganda
 
 I try to reply to every genuine message. If I don't respond right away, it's not personal — I'm probably buried in assignments or debugging something.
@@ -166,6 +208,12 @@ Also — I'm a firm believer that **you don't need fancy equipment or perfect co
 
 ---
 
+## 📄 License & Usage
+
+Unless otherwise stated in an individual repository, my projects are shared openly for **learning and reference purposes**. If you use something of mine in your own work, a credit or a star means a lot. For projects marked **MIT License**, you're free to use, modify, and distribute them as long as you keep the license notice.
+
+---
+
 <div align="center">
 
 ### ⭐ Thanks for stopping by. Feel free to look around, star a repo, or reach out.
@@ -173,5 +221,7 @@ Also — I'm a firm believer that **you don't need fancy equipment or perfect co
 ![Profile Views](https://komarev.com/ghpvc/?username=Fthnath&color=blueviolet&style=for-the-badge)
 
 **Built with curiosity, a lot of trial and error, and ❤️ by Olara Emmanuel**
+
+*Last updated: December 2026*
 
 </div>
